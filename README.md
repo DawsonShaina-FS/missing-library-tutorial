@@ -6,7 +6,7 @@
 
 # Project Overview
 
-Thia project is a tutorial that teaches you how to use React Flow to create an interactive investigation board for Missing, A ficitional crime investigation platofrm. The investiation board allows user to organize important information and visually connect evidence, witnesses, people, and locations.
+This project is a tutorial that teaches you how to use React Flow to create an interactive investigation board for Missing, A fictional crime investigation platform. The investigation board allows user to organize important information and visually connect evidence, witnesses, people, and locations.
 
 # Library Used
 
